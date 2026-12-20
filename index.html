@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111511">
+<meta name="description" content="Dein Trainingssystem zur Vorbereitung auf Polizei, BFE und SEK.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<title>POLICE // PERFORMANCE</title>
+<style>
+:root{--bg:#0b0e0c;--panel:#151a16;--panel2:#1d241e;--line:#303a31;--olive:#9baa75;--olive2:#c0cc9a;--white:#f0f2ec;--muted:#9ba397;--orange:#d5a36b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#283126 0%,transparent 34%),var(--bg);color:var(--white);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:calc(18px + env(safe-area-inset-top)) 18px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b0e0cf2;backdrop-filter:blur(16px);z-index:5}
+.brand{font-size:11px;letter-spacing:3px;color:var(--olive2);font-weight:800}.brand b{color:#fff}.topline{display:flex;justify-content:space-between;align-items:center}.status{font-size:10px;letter-spacing:1px;color:var(--olive2);border:1px solid #536044;padding:4px 8px;border-radius:20px}
+h1{font-size:27px;line-height:1.05;letter-spacing:-.8px;margin:12px 0 5px}h1 span{color:var(--olive2)}.sub{color:var(--muted);font-size:12px}
+main{max-width:760px;margin:auto;padding:16px 15px 100px}.hero{background:linear-gradient(120deg,#20291f,#111612 72%);border:1px solid #3b4738;border-radius:18px;padding:18px;margin:3px 0 17px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-20px;top:-35px;width:150px;height:150px;border:1px solid #71815b55;border-radius:50%;box-shadow:0 0 0 18px #71815b12,0 0 0 38px #71815b0a}.eyebrow{font-size:10px;letter-spacing:2px;color:var(--olive2);font-weight:800}.hero h2{font-size:23px;margin:7px 0}.hero p{color:#b5bdb0;max-width:80%;font-size:13px;margin:0}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:20px 2px 10px}.section-head h3{font-size:13px;letter-spacing:1.5px;margin:0}.section-head small{color:var(--muted);font-size:11px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.tile .symbol{font-size:19px;color:var(--olive2)}.tile h4{margin:7px 0 2px;font-size:14px}.tile p{margin:0;color:var(--muted);font-size:11px}
+.tabs{display:flex;gap:7px;overflow:auto;padding:2px 0 9px}.tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:20px;padding:8px 12px;white-space:nowrap;font-size:12px}.tab.active{background:#34402c;border-color:#78875d;color:#f5f7ef}
+button{font:inherit;cursor:pointer}.primary{background:var(--olive);color:#11170f;border:0;border-radius:10px;padding:10px 14px;font-weight:800}.secondary{background:#222a22;color:var(--white);border:1px solid #465342;border-radius:10px;padding:9px 12px}.workout{display:flex;justify-content:space-between;gap:12px;align-items:center}.workout strong{display:block;font-size:14px}.workout small{color:var(--muted)}.tag{font-size:10px;color:var(--olive2);border:1px solid #536044;border-radius:20px;padding:4px 7px;white-space:nowrap}
+.exercise{padding:11px 0;border-bottom:1px solid var(--line)}.exercise:last-child{border:0}.exercise b{font-size:13px}.exercise p{margin:2px 0 0;color:var(--muted);font-size:12px}
+label{display:block;color:var(--muted);font-size:11px;margin:10px 0 5px}input,select,textarea{width:100%;background:#0d120e;color:var(--white);border:1px solid var(--line);border-radius:9px;padding:11px;font:inherit}textarea{min-height:70px;resize:vertical}
+.metric{font-size:26px;font-weight:800;color:var(--olive2)}.metric-label{font-size:10px;color:var(--muted);letter-spacing:1px}
+.timer{font-size:42px;font-variant-numeric:tabular-nums;font-weight:800;text-align:center;padding:15px;color:var(--olive2)}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#101511f5;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:9px 5px calc(9px + env(safe-area-inset-bottom));z-index:10}.nav button{background:none;border:0;color:var(--muted);font-size:10px;display:grid;gap:3px;justify-items:center}.nav button span{font-size:18px}.nav button.active{color:var(--olive2)}
+.view{display:none}.view.active{display:block}.note{font-size:11px;color:var(--muted);margin:12px 2px}.empty{color:var(--muted);font-size:12px;padding:12px 0}
+</style>
+</head>
+<body>
+<header>
+ <div class="topline"><div class="brand">P<span style="color:#fff">/</span>P <b>PERFORMANCE SYSTEM</b></div><div class="status">● LOCAL MODE</div></div>
+ <h1>POLICE <span>// PERFORMANCE</span></h1>
+ <div class="sub">TRAIN SMART. BUILD CAPACITY. STAY CONSISTENT.</div>
+</header>
+<main>
+<section id="home" class="view active">
+ <div class="hero"><div class="eyebrow">PERSONAL PREPARATION PROGRAM</div><h2>Dein Weg. Deine Leistung.</h2><p>Strukturiertes Training für Polizei, BFE und langfristig anspruchsvolle Auswahlverfahren.</p></div>
+ <div class="section-head"><h3>TRAININGSBEREICHE</h3><small>DEIN SYSTEM</small></div>
+ <div class="grid">
+  <div class="tile"><div class="symbol">↗</div><h4>Ausdauer</h4><p>Laufen, Grundlagenausdauer, Intervalle</p></div>
+  <div class="tile"><div class="symbol">▤</div><h4>Kraft</h4><p>Eigengewicht, Rumpf, Ganzkörper</p></div>
+  <div class="tile"><div class="symbol">◷</div><h4>Leistungstest</h4><p>Zeitmessung und eigene Bestwerte</p></div>
+  <div class="tile"><div class="symbol">⌁</div><h4>Regeneration</h4><p>Mobilität, Pausen und Erholung</p></div>
+ </div>
+ <div class="section-head"><h3>DEIN FOKUS</h3><small>VORBEREITUNG</small></div>
+ <div class="card">
+  <div class="tabs" id="focusTabs">
+   <button class="tab active" data-focus="polizei">Polizei</button><button class="tab" data-focus="bfe">BFE</button><button class="tab" data-focus="sek">SEK</button>
+  </div>
+  <div id="focusText"></div>
+ </div>
+ <div class="section-head"><h3>TRAINING HEUTE</h3><small>VORSCHLAG</small></div>
+ <div class="card workout"><div><strong>Grundlagen + Rumpf</strong><small>Locker · ca. 30–40 Minuten</small></div><button class="secondary" onclick="showView('plan')">Ansehen</button></div>
+ <p class="note">Die App ersetzt keine offiziellen Anforderungen oder ärztliche Beratung. Auswahltests unterscheiden sich je nach Bundesland und Einheit.</p>
+</section>
+<section id="plan" class="view">
+ <div class="section-head"><h3>TRAININGSPLAN</h3><small>BEISPIELWOCHE</small></div>
+ <div class="card">
+  <div class="exercise"><b>Montag · Ausdauer</b><p>20–30 Min. lockerer Lauf im Gesprächstempo. Danach 5–10 Min. Mobilität.</p></div>
+  <div class="exercise"><b>Dienstag · Kraft A</b><p>2–3 Runden: 8–12 Liegestütze (angepasst), 10–15 Kniebeugen, 20–30 Sek. Plank. Saubere Technik.</p></div>
+  <div class="exercise"><b>Mittwoch · Erholung</b><p>Spaziergang oder leichte Mobilität. Kein hartes Training.</p></div>
+  <div class="exercise"><b>Donnerstag · Lauftechnik</b><p>10 Min. locker einlaufen, dann 4–6 × 1 Min. zügig mit 2 Min. locker dazwischen, auslaufen.</p></div>
+  <div class="exercise"><b>Freitag · Kraft B</b><p>2–3 Runden: Ausfallschritte 8 je Seite, Glute Bridge 12, Bird Dog 8 je Seite, Seitstütz 15–25 Sek.</p></div>
+  <div class="exercise"><b>Samstag · Optional</b><p>Lockere Aktivität nach Gefühl: Radfahren, Schwimmen oder Spaziergang.</p></div>
+  <div class="exercise"><b>Sonntag · Ruhetag</b><p>Schlaf, Essen und Erholung priorisieren.</p></div>
+ </div>
+ <p class="note">Starte mit dem unteren Umfang. Steigere nur schrittweise und nicht gleichzeitig Tempo, Strecke und Kraftumfang. Bei Schmerzen abbrechen.</p>
+ <div class="section-head"><h3>TESTBEREICHE</h3></div>
+ <div class="grid">
+  <div class="tile"><h4>Laufleistung</h4><p>Grundlagenausdauer und kontrollierte Intervalle</p></div>
+  <div class="tile"><h4>Kraftausdauer</h4><p>Drücken, Rumpf, Beine und Zugbewegungen</p></div>
+  <div class="tile"><h4>Beweglichkeit</h4><p>Hüfte, Sprunggelenk, Schulter</p></div>
+  <div class="tile"><h4>Koordination</h4><p>Fußarbeit, Gleichgewicht, Richtungswechsel</p></div>
+ </div>
+</section>
+<section id="log" class="view">
+ <div class="section-head"><h3>TRAINING EINTRAGEN</h3><small>BLEIB KONSEQUENT</small></div>
+ <div class="card">
+  <label for="kind">Trainingsart</label><select id="kind"><option>Laufen</option><option>Krafttraining</option><option>Intervalltraining</option><option>Mobilität / Regeneration</option><option>Sonstiges</option></select>
+  <label for="duration">Dauer (Minuten)</label><input id="duration" type="number" min="1" max="300" placeholder="z. B. 30">
+  <label for="distance">Distanz in km (optional)</label><input id="distance" type="number" min="0" step="0.01" placeholder="z. B. 5">
+  <label for="details">Notizen</label><textarea id="details" placeholder="Wie hat es sich angefühlt?"></textarea>
+  <div style="margin-top:12px"><button class="primary" onclick="saveEntry()">Training speichern</button></div>
+ </div>
+ <div class="section-head"><h3>LETZTE EINTRÄGE</h3><small>LOKAL GESPEICHERT</small></div>
+ <div class="card" id="entries"><div class="empty">Noch keine Einträge.</div></div>
+</section>
+<section id="stats" class="view">
+ <div class="section-head"><h3>LEISTUNG</h3><small>DEINE ENTWICKLUNG</small></div>
+ <div class="grid">
+  <div class="tile"><div class="metric" id="count">0</div><div class="metric-label">EINHEITEN</div></div>
+  <div class="tile"><div class="metric" id="minutes">0</div><div class="metric-label">MINUTEN GESAMT</div></div>
+  <div class="tile"><div class="metric" id="km">0.0</div><div class="metric-label">KILOMETER</div></div>
+  <div class="tile"><div class="metric" id="streak">0</div><div class="metric-label">EINTRÄGE DIESEN MONAT</div></div>
+ </div>
+ <div class="section-head"><h3>STOPPUHR</h3><small>ZEITMESSUNG</small></div>
+ <div class="card"><div class="timer" id="clock">00:00</div><div style="display:flex;justify-content:center;gap:8px"><button class="primary" id="startTimer" onclick="toggleTimer()">Start</button><button class="secondary" onclick="resetTimer()">Reset</button></div></div>
+ <p class="note">Deine Einträge bleiben auf diesem Gerät gespeichert. Beim Löschen der Browserdaten können sie verloren gehen.</p>
+</section>
+<section id="profile" class="view">
+ <div class="section-head"><h3>PROFIL & ZIELE</h3><small>DEINE EINSTELLUNGEN</small></div>
+ <div class="card">
+  <label for="goal">Dein aktueller Schwerpunkt</label><select id="goal"><option>Polizeieinstellungstest</option><option>BFE – langfristige Vorbereitung</option><option>SEK – langfristige Vorbereitung</option><option>Allgemeine Fitness</option></select>
+  <label for="target">Persönliches Ziel</label><input id="target" placeholder="z. B. 5 km gleichmäßig laufen">
+  <button class="primary" style="margin-top:12px" onclick="saveProfile()">Profil speichern</button>
+  <p class="note" id="profileMsg">Deine Angaben werden nur lokal auf diesem Gerät gespeichert.</p>
+ </div>
+ <div class="section-head"><h3>WICHTIG</h3></div>
+ <div class="card"><p style="font-size:12px;color:var(--muted);margin:0">Trainiere altersgerecht und steigere die Belastung langsam. Keine maximalen Tests ohne Vorbereitung. Technik geht vor Wiederholungszahl. Bei anhaltenden Schmerzen, Schwindel oder ungewöhnlicher Atemnot Training beenden und medizinisch abklären lassen. Offizielle Polizei-Anforderungen immer beim jeweiligen Bundesland prüfen.</p></div>
+</section>
+</main>
+<nav class="nav">
+ <button class="active" data-view="home"><span>⌂</span>Übersicht</button>
+ <button data-view="plan"><span>▤</span>Plan</button>
+ <button data-view="log"><span>＋</span>Eintragen</button>
+ <button data-view="stats"><span>◷</span>Leistung</button>
+ <button data-view="profile"><span>⚙</span>Profil</button>
+</nav>
+<script>
+const focusCopy={
+ polizei:"<div class='eyebrow'>BASIS AUFBAUEN</div><p style='font-size:13px;color:#c2c9bd'>Ausdauer, Ganzkörperkraft, Beweglichkeit und kontrollierte Leistung unter Zeitvorgabe. Ziel: eine stabile, vielseitige Grundlage für den jeweiligen Einstellungstest.</p>",
+ bfe:"<div class='eyebrow'>KRAFTAUSDAUER & KOORDINATION</div><p style='font-size:13px;color:#c2c9bd'>Aufbauend auf einer soliden Polizeisport-Grundlage: wiederholte Belastungen, Richtungswechsel, Rumpfstabilität und Erholung zwischen intensiveren Einheiten.</p>",
+ sek:"<div class='eyebrow'>LANGFRISTIGER LEISTUNGSAUFBAU</div><p style='font-size:13px;color:#c2c9bd'>Fortgeschrittene Ziele erst nach einer belastbaren Basis: Kraft, Ausdauer, Beweglichkeit und mentale Ruhe. Keine Abkürzungen – Qualität und langfristige Kontinuität zählen.</p>"
+};
+function setFocus(f){document.querySelectorAll('#focusTabs .tab').forEach(b=>b.classList.toggle('active',b.dataset.focus===f));document.getElementById('focusText').innerHTML=focusCopy[f]}
+document.querySelectorAll('#focusTabs button').forEach(b=>b.onclick=()=>setFocus(b.dataset.focus));setFocus('polizei');
+function showView(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));window.scrollTo(0,0);if(id==='stats')renderStats()}
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>showView(b.dataset.view));
+const readEntries=()=>JSON.parse(localStorage.getItem('pp_entries')||'[]');
+function saveEntry(){let d=Number(document.getElementById('duration').value);if(!d||d<1){alert('Bitte eine gültige Dauer eingeben.');return}let e={kind:document.getElementById('kind').value,duration:d,distance:Number(document.getElementById('distance').value)||0,details:document.getElementById('details').value,date:new Date().toISOString()};let a=readEntries();a.unshift(e);localStorage.setItem('pp_entries',JSON.stringify(a));document.getElementById('duration').value='';document.getElementById('distance').value='';document.getElementById('details').value='';renderEntries();renderStats();alert('Training lokal gespeichert.')}
+function renderEntries(){let a=readEntries();document.getElementById('entries').innerHTML=a.length?a.slice(0,12).map(e=>`<div class="exercise"><b>${e.kind} · ${e.duration} Min.</b><p>${new Date(e.date).toLocaleDateString('de-DE')} ${e.distance?`· ${e.distance} km`:''} ${e.details?`· ${e.details.replace(/[<>]/g,'')}`:''}</p></div>`).join(''):'<div class="empty">Noch keine Einträge.</div>'}
+function renderStats(){let a=readEntries();document.getElementById('count').textContent=a.length;document.getElementById('minutes').textContent=a.reduce((s,e)=>s+e.duration,0);document.getElementById('km').textContent=a.reduce((s,e)=>s+e.distance,0).toFixed(1);let m=new Date();document.getElementById('streak').textContent=a.filter(e=>{let d=new Date(e.date);return d.getMonth()===m.getMonth()&&d.getFullYear()===m.getFullYear()}).length}
+function saveProfile(){localStorage.setItem('pp_goal',document.getElementById('goal').value);localStorage.setItem('pp_target',document.getElementById('target').value);document.getElementById('profileMsg').textContent='Gespeichert – nur auf diesem Gerät.'}
+if(localStorage.getItem('pp_goal'))document.getElementById('goal').value=localStorage.getItem('pp_goal');if(localStorage.getItem('pp_target'))document.getElementById('target').value=localStorage.getItem('pp_target');
+let elapsed=0,interval=null;function displayTime(){let m=String(Math.floor(elapsed/60)).padStart(2,'0'),s=String(elapsed%60).padStart(2,'0');document.getElementById('clock').textContent=m+':'+s}
+function toggleTimer(){if(interval){clearInterval(interval);interval=null;document.getElementById('startTimer').textContent='Weiter'}else{interval=setInterval(()=>{elapsed++;displayTime()},1000);document.getElementById('startTimer').textContent='Pause'}}
+function resetTimer(){clearInterval(interval);interval=null;elapsed=0;displayTime();document.getElementById('startTimer').textContent='Start'}
+renderEntries();renderStats();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js'));
+</script>
+</body></html>
